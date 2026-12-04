@@ -35,3 +35,10 @@ variable "root_volume_size" {
   type        = number
   default     = 50
 }
+
+variable "instance_name" {
+  description = "Name for the jenkins "
+  type = "string"
+  default = "workshop-jenkins"
+
+}
